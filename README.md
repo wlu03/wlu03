@@ -7,11 +7,8 @@ hello, i'm wesley. here's some of my publicized work
 ### AI/ML Research
 - [LLM Utility Learning from Perceived Outcomes (OM-LEU)](https://github.com/wlu03/om-leu) 
 - [Benchmark: Can LLMs Optimize Code Compilers Can't?](https://github.com/wlu03/pattern-driven-optimization-benchmark)
-- [RECKONING: A Counterfactual Benchmark for Post-Break Metacognitive Recovery in Long-Horizon Agents](#)
 - [ML-Driven Market-Neutral Pairs Trading](https://wlu03.github.io/CS4641/)
 - [Unsupervised Detection on Anti-Money Laundering (9.5M Transaction)](https://fraud-detection-kappa.vercel.app/)
-- [Dense vs. MoE Layer Specialization during RL in Interleaved Models](#)
-- [Building an LM from Scratch](https://github.com/wlu03/lm-from-scratch)
 - [Every Sutton & Barto RL Algorithm, Applied to Gomoku](https://github.com/wlu03/sutton-barto-gomoku)
 
 ### Agentic Projects
@@ -19,6 +16,8 @@ hello, i'm wesley. here's some of my publicized work
 - [Multimodal Data to Robot-Ready MuJoCo Simulator](https://github.com/wlu03/world2sim) <img src="https://img.shields.io/badge/YC%20%C3%97%20DeepMind-HACKATHON-22d3ee?style=flat&labelColor=ff6b00" alt="YC × DeepMind Hackathon" height="18">
 - [AppealRX: Using RAG and a Fine-Tuned BERT Classifier to Improve Insurance Appeal Success](https://devpost.com/software/appealrx) <img src="https://img.shields.io/badge/HOF-HACK-ec4899?style=flat&logo=github&logoColor=white" alt="HOF Hack" height="18">
 
+### Robotics
+- [Point-Cloud Pose Estimation and Reach Pipeline](https://github.com/wlu03/point_cloud_reach)
 
 ### Systems
 - [Compiler Backend: MIPS Codegen](https://github.com/wlu03/tiger_compiler_2) 
