@@ -4,7 +4,7 @@ hello, i'm wesley. here's some of my publicized work
 
 ---
 
-### AI/ML Research
+# List of Projects
 - [LLM Utility Learning from Perceived Outcomes (OM-LEU)](https://github.com/wlu03/om-leu) 
 - [Benchmark: Can LLMs Optimize Code Compilers Can't?](https://github.com/wlu03/pattern-driven-optimization-benchmark)
 - [ML-Driven Market-Neutral Pairs Trading](https://wlu03.github.io/CS4641/)
