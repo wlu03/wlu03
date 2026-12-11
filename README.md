@@ -1,5 +1,7 @@
 hello, i'm Wesley Lu. I am a student at Georgia Tech studying computer science and mathematics. 
 
+contributing to the full python stack for RL including **SkyRL, JAX, and Harbor**
+
 here's some of my public accounts and work
 
 [Website](https://www.wesleylu.com) · [Blog](https://www.wesleylu.com/blog) · [GitHub](https://github.com/wlu03)
