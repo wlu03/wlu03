@@ -8,7 +8,7 @@ here's some of my public accounts and work
 
 ---
 
-# List of Projects
+# project list
 - [OM-LEU: LLM Utility Learning from Perceived Outcomes](https://github.com/wlu03/om-leu) 
 - [COLM 2026 Benchmark: Can LLMs Optimize Code Compilers Can't?](https://github.com/wlu03/pattern-driven-optimization-benchmark)
 - [ML-Driven Market-Neutral Pairs Trading](https://wlu03.github.io/CS4641/)
